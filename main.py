@@ -1,3 +1,4 @@
+"""UST Trainee Project -- Sprint 1 build"""
 def get_batch_info():
     return {
         "batch_name": "UST Trainee Project -- Sprint 1 build",
